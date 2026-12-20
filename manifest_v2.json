@@ -5,12 +5,12 @@
     "name": "愤怒的小鸟",
     "description": "愤怒的小鸟\n横屏弹弓挑战\n经典弹弓玩法装进手环：拖拽瞄准、松手发射、点击释放技能，45 个关卡、3 页选关、5 种小鸟与 4 种猪等你来打。\n怎么玩\n把手环顺时针旋转 90° 横握，整个游戏按横屏设计，图标按钮位置已按横屏烘焙。\n\n拖拽瞄准\n手指按住弹弓上的小鸟向后拖动，橡皮筋会随拖动拉长，松手即发射。拖得越远、角度越低，飞得越远。\n\n点击放技能\n小鸟飞行途中，点击屏幕任意位置释放一次技能：黄鸟冲刺、蓝鸟分裂、黑鸟爆炸、白鸟丢蛋。\n\n打倒所有猪\n用小鸟直接撞击、撞塌塔楼或用技能爆炸清掉全部绿猪即可过关，过关后解锁下一关并自动保存进度。",
     "preview": [
-      "media/Vela_Virtual_Device9p-2026-12-19-19-57-30.png",
-      "media/Vela_Virtual_Device9p-2026-12-19-19-57-39.png",
-      "media/Vela_Virtual_Device9p-2026-12-19-19-58-02.png"
+      "media/disclaimer_full.png",
+      "media/Vela_Virtual_Device9p-2026-12-19-19-58-02.png",
+      "media/Vela_Virtual_Device9p-2026-12-19-19-57-39.png"
     ],
     "icon": "media/logo.png",
-    "cover": "media/页面 1.webp",
+    "cover": "media/页面 1 (1).png",
     "author": [
       {
         "name": "bandbbs_1268268",
