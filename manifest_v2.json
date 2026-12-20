@@ -23,12 +23,24 @@
     "xmb10p": {
       "version": "1.5.2",
       "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.2.rpk",
-      "versionCode": 8
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
+        }
+      ]
     },
     "xmb9p": {
       "version": "1.5.2",
       "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.2.rpk",
-      "versionCode": 8
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
+        }
+      ]
     }
   },
   "ext": {}
