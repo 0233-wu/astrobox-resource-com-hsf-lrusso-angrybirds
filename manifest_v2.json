@@ -21,14 +21,14 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.5.1",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.1.rpk",
-      "versionCode": 7
+      "version": "1.5.2",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.2.rpk",
+      "versionCode": 8
     },
     "xmb9p": {
-      "version": "1.5.1",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.1.rpk",
-      "versionCode": 7
+      "version": "1.5.2",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.2.rpk",
+      "versionCode": 8
     }
   },
   "ext": {}
