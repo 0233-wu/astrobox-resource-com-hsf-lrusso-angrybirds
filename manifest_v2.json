@@ -18,13 +18,28 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "求赞助!!",
+      "url": "https://ifdian.net/item/c666c014af4c11f194615254001e7c00",
+      "icon": "globe"
+    },
+    {
+      "title": "B站主页(不想赞助的给个关注呗🧡)",
+      "url": "https://b23.tv/zJK8iGt",
+      "icon": "newspaper"
+    }
+  ],
   "downloads": {
     "xmb10p": {
-      "version": "1.5.2",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.2.rpk",
-      "versionCode": 8,
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band9pro.rpk",
+      "versionCode": 9,
       "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        },
         {
           "version": "1.5.2",
           "content": "1.降低了难度"
@@ -32,13 +47,105 @@
       ]
     },
     "xmb9p": {
-      "version": "1.5.2",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.5.2.rpk",
-      "versionCode": 8,
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band9pro.rpk",
+      "versionCode": 9,
       "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        },
         {
           "version": "1.5.2",
           "content": "1.降低了难度"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.watch5.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.watch5.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.watch6.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band10.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band10.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band11.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band11.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.6.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band9.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.6.0",
+          "content": "1.适配大量设备(求赞助!!!!!)"
         }
       ]
     }
