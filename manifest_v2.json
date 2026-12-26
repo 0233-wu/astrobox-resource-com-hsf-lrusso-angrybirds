@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band9pro.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.band9pro.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
@@ -47,10 +51,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band9pro.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.band9pro.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
@@ -62,90 +70,154 @@
       ]
     },
     "xmrw5": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.watch5.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.watch5.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     },
     "xmrw5xring": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.watch5.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.watch5.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     },
     "xmrw6": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.watch6.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.watch5.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     },
     "xmb10": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band10.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.band10.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band10.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.band10.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     },
     "xmb11": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band11.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.band11.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band11.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.band11.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     },
     "xmb9": {
-      "version": "1.6.0",
-      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.6.0.band9.rpk",
-      "versionCode": 9,
+      "version": "1.7.0",
+      "file_name": "downloads/com.hsf.lrusso.angrybirds.release.1.7.0.band9.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.加入了许多关卡😀(我要养不起大肥鱼了,赏我点token钱吧😭)"
+        },
         {
           "version": "1.6.0",
           "content": "1.适配大量设备(求赞助!!!!!)"
+        },
+        {
+          "version": "1.5.2",
+          "content": "1.降低了难度"
         }
       ]
     }
